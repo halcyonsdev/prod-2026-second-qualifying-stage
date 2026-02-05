@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - UserGetByIdTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>UserGetByIdTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/main.user.html">main.user</a> &gt; UserGetByIdTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">6</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">0.470s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+<li>
+<a href="#tab2">Standard error</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Method name</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">GET /users/{id}: ADMIN получает профиль любого пользователя (Успех 200)</td>
+<td class="success">adminGetsAnySuccess()</td>
+<td class="success">0.011s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /users/{id}: Ошибка 404 если пользователя не существует (для ADMIN)</td>
+<td class="success">adminGetsNonExistentNotFound()</td>
+<td class="success">0.024s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /users/{id}: Ошибка 422 при неверном формате UUID</td>
+<td class="success">getInvalidUuidFormat()</td>
+<td class="success">0.013s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /users/{id}: Ошибка 401 без токена</td>
+<td class="success">getNoTokenUnauthorized()</td>
+<td class="success">0.357s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /users/{id}: USER пытается получить чужой профиль (Ошибка 403)</td>
+<td class="success">userGetsOtherForbidden()</td>
+<td class="success">0.012s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">GET /users/{id}: USER получает собственный профиль (Успех 200)</td>
+<td class="success">userGetsSelfSuccess()</td>
+<td class="success">0.053s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>20:46:03.641 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [main.user.UserGetByIdTest]: UserGetByIdTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+20:46:03.680 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration main.Application for test class main.user.UserGetByIdTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-01-24T20:46:03.815+03:00  INFO 56969 --- [    Test worker] main.user.UserGetByIdTest                : Starting UserGetByIdTest using Java 21.0.8 with PID 56969 (started by ruslansadikov in /Users/ruslansadikov/programming/prod/halcyon-ruslan_gmail-com/solution)
+2026-01-24T20:46:03.815+03:00  INFO 56969 --- [    Test worker] main.user.UserGetByIdTest                : The following 1 profile is active: &quot;test&quot;
+2026-01-24T20:46:04.076+03:00  INFO 56969 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-24T20:46:04.100+03:00  INFO 56969 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 3 JPA repository interfaces.
+2026-01-24T20:46:04.263+03:00  INFO 56969 --- [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-24T20:46:04.284+03:00  INFO 56969 --- [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-01-24T20:46:04.295+03:00  INFO 56969 --- [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-01-24T20:46:04.374+03:00  INFO 56969 --- [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-24T20:46:04.383+03:00  INFO 56969 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-24T20:46:04.453+03:00  INFO 56969 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@768f4b42
+2026-01-24T20:46:04.454+03:00  INFO 56969 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-24T20:46:04.786+03:00  INFO 56969 --- [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-24T20:46:04.827+03:00  INFO 56969 --- [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-24T20:46:05.011+03:00  INFO 56969 --- [    Test worker] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-24T20:46:05.047+03:00  WARN 56969 --- [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-24T20:46:05.062+03:00  WARN 56969 --- [    Test worker] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 0036cd16-eb94-4454-9676-3472c37b46d1
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-24T20:46:05.158+03:00  INFO 56969 --- [    Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1545ef47, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@48dfce5c, main.filter.RequestLoggingFilter@10660795, org.springframework.security.web.context.SecurityContextHolderFilter@49318c2a, org.springframework.security.web.header.HeaderWriterFilter@54972f9a, org.springframework.web.filter.CorsFilter@eccaf1b, org.springframework.security.web.authentication.logout.LogoutFilter@1ef8f7e6, main.filter.JwtAuthenticationFilter@2f025e9e, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@59eb987a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@31b4c003, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3dceec83, org.springframework.security.web.session.SessionManagementFilter@78b293a, org.springframework.security.web.access.ExceptionTranslationFilter@1001b435, org.springframework.security.web.access.intercept.AuthorizationFilter@73a5cc47]
+2026-01-24T20:46:05.267+03:00  INFO 56969 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-01-24T20:46:05.267+03:00  INFO 56969 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-01-24T20:46:05.267+03:00  INFO 56969 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-01-24T20:46:05.274+03:00  INFO 56969 --- [    Test worker] main.user.UserGetByIdTest                : Started UserGetByIdTest in 1.553 seconds (process running for 1.921)
+2026-01-24T20:46:05.607+03:00  WARN 56969 --- [    Test worker] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/api/v1/users/5dc7cee4-4552-42ee-ad17-b362f0760aea' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-01-24T20:46:05.617+03:00  INFO 56969 --- [    Test worker] main.filter.RequestLoggingFilter         : 
+=== HTTP LOG ===
+Method: GET
+URI: /api/v1/users/5dc7cee4-4552-42ee-ad17-b362f0760aea
+Status: 401
+Time: 11ms
+Request Body: [empty]
+Response Body: {&quot;code&quot;:&quot;UNAUTHORIZED&quot;,&quot;message&quot;:&quot;Токен отсутствует или невалиден&quot;,&quot;traceId&quot;:&quot;840854cd-b1a5-4754-b856-601a15b2d2e3&quot;,&quot;timestamp&quot;:&quot;2026-01-24T17:46:05.613235Z&quot;,&quot;path&quot;:&quot;/api/v1/users/5dc7cee4-4552-42ee-ad17-b362f0760aea&quot;}
+==================
+2026-01-24T20:46:05.688+03:00  INFO 56969 --- [    Test worker] main.filter.RequestLoggingFilter         : 
+=== HTTP LOG ===
+Method: GET
+URI: /api/v1/users/b3fb57f2-852a-49cb-a5ca-e9f7b45f92ac
+Status: 200
+Time: 43ms
+Request Body: [empty]
+Response Body: {&quot;id&quot;:&quot;b3fb57f2-852a-49cb-a5ca-e9f7b45f92ac&quot;,&quot;email&quot;:&quot;userA@test.ru&quot;,&quot;fullName&quot;:&quot;User Alpha&quot;,&quot;region&quot;:null,&quot;gender&quot;:null,&quot;age&quot;:null,&quot;maritalStatus&quot;:null,&quot;role&quot;:&quot;USER&quot;,&quot;isActive&quot;:true,&quot;createdAt&quot;:&quot;2026-01-24T17:46:05.639566Z&quot;,&quot;updatedAt&quot;:&quot;2026-01-24T17:46:05.639575Z&quot;}
+==================
+2026-01-24T20:46:05.701+03:00  INFO 56969 --- [    Test worker] main.filter.RequestLoggingFilter         : 
+=== HTTP LOG ===
+Method: GET
+URI: /api/v1/users/not-a-uuid
+Status: 422
+Time: 5ms
+Request Body: [empty]
+Response Body: {&quot;code&quot;:&quot;VALIDATION_FAILED&quot;,&quot;message&quot;:&quot;Некоторые поля не прошли валидацию&quot;,&quot;traceId&quot;:&quot;8ea4371b-fab8-447c-a459-a437d89d8c80&quot;,&quot;timestamp&quot;:&quot;2026-01-24T17:46:05.699536Z&quot;,&quot;path&quot;:&quot;/api/v1/users/not-a-uuid&quot;,&quot;fieldErrors&quot;:[{&quot;field&quot;:&quot;id&quot;,&quot;issue&quot;:&quot;некорректный формат значения, ожидался UUID&quot;,&quot;rejectedValue&quot;:&quot;not-a-uuid&quot;}]}
+==================
+2026-01-24T20:46:05.710+03:00  INFO 56969 --- [    Test worker] main.filter.RequestLoggingFilter         : 
+=== HTTP LOG ===
+Method: GET
+URI: /api/v1/users/b29faece-9c3a-48e4-bc3e-d359ede2200d
+Status: 200
+Time: 2ms
+Request Body: [empty]
+Response Body: {&quot;id&quot;:&quot;b29faece-9c3a-48e4-bc3e-d359ede2200d&quot;,&quot;email&quot;:&quot;userA@test.ru&quot;,&quot;fullName&quot;:&quot;User Alpha&quot;,&quot;region&quot;:null,&quot;gender&quot;:null,&quot;age&quot;:null,&quot;maritalStatus&quot;:null,&quot;role&quot;:&quot;USER&quot;,&quot;isActive&quot;:true,&quot;createdAt&quot;:&quot;2026-01-24T17:46:05.705292Z&quot;,&quot;updatedAt&quot;:&quot;2026-01-24T17:46:05.705300Z&quot;}
+==================
+2026-01-24T20:46:05.712+03:00  INFO 56969 --- [    Test worker] main.filter.RequestLoggingFilter         : 
+=== HTTP LOG ===
+Method: GET
+URI: /api/v1/users/e2218560-d51c-447d-b471-1a8596cafb6b
+Status: 200
+Time: 1ms
+Request Body: [empty]
+Response Body: {&quot;id&quot;:&quot;e2218560-d51c-447d-b471-1a8596cafb6b&quot;,&quot;email&quot;:&quot;userB@test.ru&quot;,&quot;fullName&quot;:&quot;User Beta&quot;,&quot;region&quot;:null,&quot;gender&quot;:null,&quot;age&quot;:null,&quot;maritalStatus&quot;:null,&quot;role&quot;:&quot;USER&quot;,&quot;isActive&quot;:true,&quot;createdAt&quot;:&quot;2026-01-24T17:46:05.706817Z&quot;,&quot;updatedAt&quot;:&quot;2026-01-24T17:46:05.706823Z&quot;}
+==================
+2026-01-24T20:46:05.726+03:00  INFO 56969 --- [    Test worker] main.filter.RequestLoggingFilter         : 
+=== HTTP LOG ===
+Method: GET
+URI: /api/v1/users/ba973c10-8f21-44b4-945a-ac8b540d36ec
+Status: 403
+Time: 4ms
+Request Body: [empty]
+Response Body: {&quot;code&quot;:&quot;FORBIDDEN&quot;,&quot;message&quot;:&quot;Недостаточно прав для выполнения операции&quot;,&quot;traceId&quot;:&quot;c841565b-e420-47be-9e5f-58ec3efe4bfc&quot;,&quot;timestamp&quot;:&quot;2026-01-24T17:46:05.726119Z&quot;,&quot;path&quot;:&quot;/api/v1/users/ba973c10-8f21-44b4-945a-ac8b540d36ec&quot;}
+==================
+2026-01-24T20:46:05.750+03:00  INFO 56969 --- [    Test worker] main.filter.RequestLoggingFilter         : 
+=== HTTP LOG ===
+Method: GET
+URI: /api/v1/users/bf2cc4e4-1cd4-44a3-979a-61e4be83e4f3
+Status: 404
+Time: 15ms
+Request Body: [empty]
+Response Body: {&quot;code&quot;:&quot;NOT_FOUND&quot;,&quot;message&quot;:&quot;Ресурс не найден&quot;,&quot;traceId&quot;:&quot;2b1c7a0c-8eb5-41a4-b4ea-fbd26be005cb&quot;,&quot;timestamp&quot;:&quot;2026-01-24T17:46:05.749943Z&quot;,&quot;path&quot;:&quot;/api/v1/users/bf2cc4e4-1cd4-44a3-979a-61e4be83e4f3&quot;,&quot;details&quot;:{&quot;userId&quot;:&quot;bf2cc4e4-1cd4-44a3-979a-61e4be83e4f3&quot;}}
+==================
+</pre>
+</span>
+</div>
+<div id="tab2" class="tab">
+<h2>Standard error</h2>
+<span class="code">
+<pre>WARNING: A Java agent has been loaded dynamically (/Users/ruslansadikov/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.10/90ed94ac044ea8953b224304c762316e91fd6b31/byte-buddy-agent-1.14.10.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.10</a> at 24 янв. 2026 г., 20:46:05</p>
+</div>
+</div>
+</body>
+</html>
